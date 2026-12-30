@@ -1,6 +1,7 @@
 # ViPER4EQ-APO: ViPER effects as a VST2 for Equalizer APO
 
 A personal wrapper that runs [ViPERDSP](https://github.com/likelikeslike/ViPERDSP) inside Equalizer APO (64-bit). Loads and saves ViPER4Android-style presets. Written with Claude (AI).
+(i got zero experience with coding)
 
 ## Build (Linux or WSL, with mingw-w64)
 1. Clone ViPERDSP next to this folder, then `git -C ../ViPERDSP checkout 37efd717b34e45889de118d3948750fc79619fba`
