@@ -1,4 +1,4 @@
-# ViPER Full: ViPER effects as a VST2 for Equalizer APO
+# ViPER4EQ-APO: ViPER effects as a VST2 for Equalizer APO
 
 A personal wrapper that runs [ViPERDSP](https://github.com/likelikeslike/ViPERDSP) inside Equalizer APO (64-bit). Loads and saves ViPER4Android-style presets. Written with Claude (AI).
 
