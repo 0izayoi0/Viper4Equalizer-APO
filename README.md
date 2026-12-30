@@ -8,7 +8,7 @@ A personal wrapper that runs [ViPERDSP](https://github.com/likelikeslike/ViPERDS
 2. `bash build.sh`
 3. Copy `ViPERFull.dll` into `EqualizerAPO\VSTPlugins`
 
-Keep the `-include stdlib.h` flag: without it the compressor silently stops working.
+Keep the `-include stdlib.h` flag. it the compressor stops working otherwise.
 
 ## Credits and licensing
 - DSP: ViPERDSP (reverse-engineered; its README says personal, non-commercial use only). It is not included here, and no binaries are published.
